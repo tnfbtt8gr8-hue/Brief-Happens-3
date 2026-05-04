@@ -1,0 +1,11 @@
+{
+  "name": "analyst-team-workspace",
+  "version": "6.2.0",
+  "private": true,
+  "description": "Analyst team workspace with trained technical Bob teammate engines, field coach popups and public doctrine knowledge packs.",
+  "scripts": {
+    "check": "node --check public/assets/app.js && node --check api/health.js && node --check api/auth/config.js",
+    "build": "npm run check",
+    "serve": "python3 -m http.server 3000 -d public"
+  }
+}
